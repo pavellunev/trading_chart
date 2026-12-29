@@ -7,6 +7,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- The Extending article has a pane fed by the app's own data: daily mention counts of an asset under daily candles.
+
 ### Changed
 
 - The legend above a pane wraps onto further lines instead of scrolling sideways. Every item (the `NAME(params)` title of an
